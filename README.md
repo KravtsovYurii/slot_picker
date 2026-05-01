@@ -58,3 +58,9 @@ flutter test test/generate_slots_test.dart
 2. Реальне API - змінити LocalDataSource на запити до API
 3. Кешування - зберігати ScheduleData у shared_preferences для офлайну
 4. Додавання анімацій
+
+## Вигляд додатку
+
+<p align="center">
+  <img src="assets/app.jpg" width="350" title="Екран Новий запис">
+</p>
